@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aviator Premium Signals</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    body {margin:0; font-family:'Poppins',sans-serif; background:#0f0f1a; color:#fff;}
+    header {background:linear-gradient(90deg,#ff0033,#cc0000); padding:20px; text-align:center; font-size:26px; font-weight:700;}
+    .hero {text-align:center; padding:60px 20px; background:#1c1c2e;}
+    .hero h1 {font-size:42px; margin-bottom:12px; color:#ff0033;}
+    .container {max-width:1100px; margin:40px auto; padding:20px;}
+    h2 {text-align:center; color:#ff0033; margin-bottom:20px; font-weight:700;}
+    .platforms {display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:20px;}
+    .platform-card {background:#1c1c2e; border-radius:12px; padding:20px; text-align:center;}
+    .platform-card h3 {margin:0; font-size:20px;}
+    .buy-btn {margin-top:15px; padding:12px 20px; background:linear-gradient(90deg,#ff0033,#cc0000); border:none; border-radius:8px; color:#fff; font-weight:600; cursor:pointer;}
+    .buy-btn:hover {background:#a50000;}
+    .popup {display:none; position:fixed; top:0; left:0; width:100%; height:100%; background:rgba(0,0,0,0.8); justify-content:center; align-items:center; z-index:999;}
+    .popup-content {background:#1c1c2e; padding:25px; border-radius:12px; width:380px; text-align:center;}
+    .popup-content h3 {margin-top:0; color:#ff0033;}
+    input[type="file"], input[type="email"] {margin:10px 0; padding:10px; width:90%; border-radius:6px; border:none;}
+    .close-btn {margin-top:15px; padding:10px 20px; background:#f44336; border:none; border-radius:8px; cursor:pointer; color:#fff; font-weight:600;}
+    .close-btn:hover {background:#d32f2f;}
+    .reviews {background:#1c1c2e; border-radius:12px; padding:20px; margin-top:40px;}
+    .review {border-bottom:1px solid #333; padding:8px 0; font-size:14px;}
+    .review:last-child {border-bottom:none;}
+    .add-review {margin-top:15px; text-align:center;}
+    .add-review input {padding:8px; width:80%; border-radius:8px; border:none; margin-bottom:10px;}
+    .add-review button {padding:10px 15px; background:linear-gradient(90deg,#ff0033,#cc0000); border:none; border-radius:8px; color:#fff; font-weight:600;}
+    footer {text-align:center; padding:15px; margin-top:40px; background:#1c1c2e; font-size:14px; color:#aaa;}
+  </style>
+</head>
+<body>
+  <header>🔥 Aviator Premium Signals 🔥</header>
+
+  <div class="hero">
+    <h1>Win Big with Premium Signals 🚀</h1>
+    <p>Choose your platform & receive accurate signals instantly</p>
+  </div>
+
+  <div class="container">
+    <h2>🎮 Select Your Platform</h2>
+    <div class="platforms">
+      <div class="platform-card">
+        <h3>1xBet</h3>
+        <button class="buy-btn" onclick="alert('Demo Mode: Package selection')">Buy Now</button>
+      </div>
+      <div class="platform-card">
+        <h3>1Win</h3>
+        <button class="buy-btn" onclick="alert('Demo Mode: Package selection')">Buy Now</button>
+      </div>
+      <div class="platform-card">
+        <h3>Mostbet</h3>
+        <button class="buy-btn" onclick="alert('Demo Mode: Package selection')">Buy Now</button>
+      </div>
+      <div class="platform-card">
+        <h3>Pak Games</h3>
+        <button class="buy-btn" onclick="alert('Demo Mode: Package selection')">Buy Now</button>
+      </div>
+      <div class="platform-card">
+        <h3>Fantasy Gem</h3>
+        <button class="buy-btn" onclick="alert('Demo Mode: Package selection')">Buy Now</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="container reviews">
+    <h2>⭐ Customer Reviews</h2>
+    <div id="reviewsList">
+      <div class="review">🔥 Amazing signals! Won big in Aviator.</div>
+      <div class="review">💯 Very accurate and helpful.</div>
+      <div class="review">🚀 Best platform for signals, worth the price.</div>
+      <div class="review">💰 Made profit on my first try!</div>
+      <div class="review">🔥 Got my signals on time, perfect results.</div>
+    </div>
+    <div class="add-review">
+      <input type="text" id="newReview" placeholder="Write your review...">
+      <button onclick="addReview()">Add Review</button>
+    </div>
+  </div>
+
+  <footer>© 2025 Aviator Signals | Demo Website</footer>
+
+  <script>
+    function addReview() {
+      let reviewText = document.getElementById("newReview").value;
+      if(reviewText !== "") {
+        let div = document.createElement("div");
+        div.className = "review";
+        div.innerText = reviewText;
+        document.getElementById("reviewsList").appendChild(div);
+        document.getElementById("newReview").value = "";
+      }
+    }
+  </script>
+</body>
+</html>
